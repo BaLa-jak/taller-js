@@ -119,7 +119,7 @@ body {
   pointer-events: none;
 }
 
-.campo--buscar {
+.campo.campo--buscar {
   padding-left: 32px;
 }
 
