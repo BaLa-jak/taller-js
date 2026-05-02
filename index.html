@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Talleres Académicos — Registro en línea | UES</title>
+    <meta name="description" content="Regístrate en los talleres académicos de la Universidad UES. Cursos de JavaScript, Python, Java, C#, PHP y Ruby para estudiantes de Ingeniería en Software." />
+    <meta name="keywords" content="talleres académicos, UES, JavaScript, Python, Java, programación web, ingeniería en software, inscripción" />
+    <meta name="author" content="Universidad UES" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://ues.mx/talleres" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="UES — Talleres Académicos" />
+    <meta property="og:title" content="Talleres Académicos — Registro en línea | UES" />
+    <meta property="og:description" content="Regístrate en los talleres académicos de programación de la UES. Cursos de JavaScript, Python, Java, C#, PHP y Ruby. Cupos limitados." />
+    <meta property="og:url" content="https://ues.mx/talleres" />
+    <meta property="og:image" content="https://ues.mx/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Talleres Académicos UES — Registro en línea" />
+    <meta property="og:locale" content="es_MX" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Talleres Académicos — Registro en línea | UES" />
+    <meta name="twitter:description" content="Regístrate en los talleres académicos de programación de la UES. Cupos limitados." />
+    <meta name="twitter:image" content="https://ues.mx/og-image.png" />
+    <meta name="twitter:image:alt" content="Talleres Académicos UES — Registro en línea" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Universidad UES",
+      "description": "Plataforma de registro para talleres académicos de programación",
+      "url": "https://ues.mx/talleres",
+      "offers": {
+        "@type": "Offer",
+        "category": "Taller Académico",
+        "educationalLevel": "Educación Superior"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="encabezado-inner">
+        <span class="encabezado-eyebrow">UES · Sistema de Registro</span>
+        <h1>Talleres Académicos</h1>
+      </div>
+    </header>
+
+    <main class="layout" id="contenido-principal">
+      <section class="panel-talleres" aria-label="Catálogo de talleres">
+        <div class="panel-header">
+          <h2>Disponibles</h2>
+          <div class="buscador-wrapper">
+            <svg class="buscador-icono" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input
+              type="text"
+              id="buscador"
+              placeholder="Buscar taller..."
+              class="campo campo--buscar"
+            />
+          </div>
+        </div>
+        <div id="lista-talleres" class="grid-talleres"></div>
+      </section>
+
+      <aside class="panel-lateral" aria-label="Panel de inscripción">
+        <section class="seccion">
+          <h2>Inscripción</h2>
+          <form id="formulario-registro" class="formulario">
+            <div class="campo-grupo">
+              <label for="nombre">Nombre del alumno</label>
+              <input type="text" id="nombre" class="campo" placeholder="Ej. Ana López" />
+            </div>
+            <div class="campo-grupo">
+              <label for="correo">Correo institucional</label>
+              <input type="email" id="correo" class="campo" placeholder="12345678901@ues.mx" />
+            </div>
+            <div class="campo-grupo">
+              <label for="taller-seleccionado">Taller seleccionado</label>
+              <input type="text" id="taller-seleccionado" class="campo campo--readonly" readonly placeholder="Selecciona un taller" />
+            </div>
+            <button type="submit" class="boton">Registrar alumno</button>
+          </form>
+          <div id="mensaje" class="mensaje" role="status" aria-live="polite"></div>
+        </section>
+
+        <section class="seccion">
+          <h2>
+            Inscritos
+            <span id="contador-inscritos" class="badge">0</span>
+          </h2>
+          <ul id="lista-inscritos" class="lista-inscritos"></ul>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="pie">
+      <p>JavaScript fundamentos · UES</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
